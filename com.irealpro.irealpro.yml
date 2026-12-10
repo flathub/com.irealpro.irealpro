@@ -39,8 +39,8 @@ modules:
         filename: irealpro.deb
         only-arches: [x86_64]
         url: https://linux.irealpro.com/irealpro_latest_amd64.deb
-        sha256: c9a568e06e00f41b84e5c863118f13c56b3181262ade030ae8b7ee032d3c9720
-        size: 231554504
+        sha256: d3b29b3adc264bbf61370afd35e1fa6736429bfd5de696855cd50ae04038eec2
+        size: 231627140
         x-checker-data:
           type: rotating-url
           url: https://linux.irealpro.com/irealpro_latest_amd64.deb
@@ -48,8 +48,8 @@ modules:
         filename: irealpro.deb
         only-arches: [aarch64]
         url: https://linux.irealpro.com/irealpro_latest_arm64.deb
-        sha256: 35ed6fe8a864712508f91fb73f63880c6325fd3ae0f5ec3410aa971aa732f8a9
-        size: 226712712
+        sha256: 40f3bd8351648c2ded93a6ab990224f5f4374fa2414c5ac95b9e8a45e880fcb9
+        size: 226618556
         x-checker-data:
           type: rotating-url
           url: https://linux.irealpro.com/irealpro_latest_arm64.deb
